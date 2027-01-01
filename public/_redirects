@@ -1,0 +1,10 @@
+# Redirects. More specific rules first.
+# Older and mistyped addresses for Parallels.
+/gp        /p         301
+/gp/*      /p/:splat  301
+/GP        /p         301
+/GP/*      /p/:splat  301
+/P         /p         301
+/P/*       /p/:splat  301
+/parallels /p         301
+/about     /how-it-works 301

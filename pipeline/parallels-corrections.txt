@@ -1,0 +1,13 @@
+# Parallels: hand corrections to the word matches
+#
+# Shorthand: docs/parallels-tuning.md. One correction per line; group them under a "# passage" heading.
+#   Mk 1:10 "breaking open" = Mt 3:16 "were opened"   these words match (copied, maybe altered)
+#   Mt 3:14 "John" x Mk 1:9 "John"                     these two are not a match
+#   - Lk 3:22 "in a bodily form"                       nothing here was copied
+#   ok Mk 1:9-11                                       whole passage checked by hand
+#   // why: ...                                        the reason (on the line, or the line after)
+#   ? ...                                              an open question; changes nothing
+#
+# Every line is also a test: `python3 pipeline/parallels.py --check` shows which ones the matcher
+# now gets right without help.
+

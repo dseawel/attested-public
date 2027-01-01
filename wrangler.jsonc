@@ -1,0 +1,17 @@
+// How Cloudflare serves Attested. Without this file it guessed these same settings on every deploy, and couldn't make
+// a test link for a branch. (Read by `npx wrangler deploy` for main and `npx wrangler preview` for every other branch.)
+{
+  "name": "attested",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  // No request logs: the counts are the only thing kept (see the privacy line in About).
+  "observability": { "enabled": false },
+  // Branch test links. Empty on purpose: they never count.
+  "previews": {}
+}
